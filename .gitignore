@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+
+# IDE
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Training artifacts
+models/
+weights/
+checkpoints/
+logs/
+wandb/
+runs/
+
+# Data
+data/
+datasets/
+processed_data/
+
+# Documentation builds
+docs/_build/
